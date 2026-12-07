@@ -1,0 +1,42 @@
+﻿  Button.cpp
+A:\projectsVScpp\CatJump\Button.cpp(13,32): warning C4305: аргумент: усечение из "double" в "T"
+A:\projectsVScpp\CatJump\Button.cpp(13,32): warning C4305:         with
+A:\projectsVScpp\CatJump\Button.cpp(13,32): warning C4305:         [
+A:\projectsVScpp\CatJump\Button.cpp(13,32): warning C4305:             T=float
+A:\projectsVScpp\CatJump\Button.cpp(13,32): warning C4305:         ]
+A:\projectsVScpp\CatJump\Button.cpp(13,27): warning C4305: аргумент: усечение из "double" в "T"
+A:\projectsVScpp\CatJump\Button.cpp(13,27): warning C4305:         with
+A:\projectsVScpp\CatJump\Button.cpp(13,27): warning C4305:         [
+A:\projectsVScpp\CatJump\Button.cpp(13,27): warning C4305:             T=float
+A:\projectsVScpp\CatJump\Button.cpp(13,27): warning C4305:         ]
+  Cat.cpp
+A:\projectsVScpp\CatJump\Cat.cpp(73,22): warning C4244: инициализация: преобразование "T" в "float", возможна потеря данных
+A:\projectsVScpp\CatJump\Cat.cpp(73,22): warning C4244:         with
+A:\projectsVScpp\CatJump\Cat.cpp(73,22): warning C4244:         [
+A:\projectsVScpp\CatJump\Cat.cpp(73,22): warning C4244:             T=unsigned int
+A:\projectsVScpp\CatJump\Cat.cpp(73,22): warning C4244:         ]
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:         with
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:         [
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:             T=unsigned int
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:         ]
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:         and
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:         [
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:             T=float
+A:\projectsVScpp\CatJump\Cat.cpp(99,37): warning C4244:         ]
+  Initialization.cpp
+  Platform.cpp
+  Slider.cpp
+A:\projectsVScpp\CatJump\Slider.cpp(12,36): warning C4305: аргумент: усечение из "double" в "T"
+A:\projectsVScpp\CatJump\Slider.cpp(12,36): warning C4305:         with
+A:\projectsVScpp\CatJump\Slider.cpp(12,36): warning C4305:         [
+A:\projectsVScpp\CatJump\Slider.cpp(12,36): warning C4305:             T=float
+A:\projectsVScpp\CatJump\Slider.cpp(12,36): warning C4305:         ]
+A:\projectsVScpp\CatJump\Slider.cpp(12,30): warning C4305: аргумент: усечение из "double" в "T"
+A:\projectsVScpp\CatJump\Slider.cpp(12,30): warning C4305:         with
+A:\projectsVScpp\CatJump\Slider.cpp(12,30): warning C4305:         [
+A:\projectsVScpp\CatJump\Slider.cpp(12,30): warning C4305:             T=float
+A:\projectsVScpp\CatJump\Slider.cpp(12,30): warning C4305:         ]
+  Source.cpp
+  Создание кода...
+  CatJump.vcxproj -> A:\projectsVScpp\CatJump\x64\Debug\CatJump.exe
